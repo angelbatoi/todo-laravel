@@ -24,8 +24,7 @@
 
     <footer class="footer">
         <div class="container">
-            {{-- Canvi per al vídeo: afig ací el teu nom i cognoms --}}
-            <p>Desplegament d'Aplicacions Web · 2n DAW · CIPFP Batoi</p>
+            <p>Angel Molla Lillo - Desplegament d'Aplicacions Web · 2n DAW · CIPFP Batoi</p>
         </div>
     </footer>
 </body>
