@@ -7,7 +7,7 @@ require 'recipe/laravel.php';
 
 set('application', 'todo_amolla');
 set('repository', 'https://github.com/angelbatoi/todo-laravel.git');
-set('git_tty', true);
+set('git_tty', true); //Terminal interactiva para git
 set('keep_releases', 5);
 
 // Ficheros y directorios compartidos y de escritura.
